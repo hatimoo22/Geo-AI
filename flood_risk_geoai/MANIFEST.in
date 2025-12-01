@@ -1,0 +1,4 @@
+include README.md
+include LICENSE
+recursive-include flood_risk_geoai *
+recursive-include demo *

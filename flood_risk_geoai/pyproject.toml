@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flood-risk-geoai"
+version = "0.1.0"
+description = "GeoAI tool for detecting flood water and assessing building impact using Sentinel-2 and a pretrained HuggingFace model."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+
+authors = [
+  {name = "Your Name", email = "your@email.com"}
+]
+
+dependencies = [
+  "torch",
+  "numpy",
+  "rasterio",
+  "geopandas",
+  "shapely",
+  "huggingface_hub",
+  "tqdm",
+  "fastapi",
+  "uvicorn",
+  "folium"
+]
+
+[project.scripts]
+flood-risk-geoai = "flood_risk_geoai.cli:main"

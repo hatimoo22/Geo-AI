@@ -1,0 +1,4 @@
+class Config:
+    TILE_SIZE = 512
+    TILE_OVERLAP = 32
+    DEFAULT_THRESHOLD = 0.5
